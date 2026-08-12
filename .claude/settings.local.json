@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash -c 'source /home/thiago/.cache/pypoetry/virtualenvs/fastapi-zero--lZDGpmH-py3.13/bin/activate && which python && echo VIRTUAL_ENV=$VIRTUAL_ENV && echo PS1=$PS1')",
+      "Read(//home/thiago/**)",
+      "Bash(env)"
+    ]
+  }
+}
